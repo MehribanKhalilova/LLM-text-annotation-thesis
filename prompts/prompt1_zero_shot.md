@@ -32,4 +32,10 @@ Article: "A chip maker unveiled a new processor designed to run AI models faster
 
 ## Model output
 
-_Paste the model's response here (model name + date)._
+**Model:** Claude Opus 5.5 (`claude-opus-5-5`) — 2026-12-08
+
+```json
+{"understanding": "A semiconductor company launched a new processor that speeds up running AI models on laptops.", "candidates": ["Sci/Tech", "Business"], "reasoning": "A company is involved, but the article is about the product and its technical capability, not about markets, revenue or shares.", "label": "Sci/Tech"}
+```
+
+Predicted y = **Sci/Tech** (matches expected y)
