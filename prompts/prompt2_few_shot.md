@@ -47,4 +47,10 @@ Article: "A chip maker unveiled a new processor designed to run AI models faster
 
 ## Model output
 
-_Paste the model's response here (model name + date)._
+**Model:** Claude Opus 5.5 (`claude-opus-5-5`) — 2026-12-08
+
+```json
+{"understanding": "A chip maker announced a new laptop processor optimised for AI workloads.", "candidates": ["Sci/Tech", "Business"], "reasoning": "This matches the pattern of Examples 1 and 5 (new AI / processor products → Sci/Tech) rather than Example 4 (share price → Business); the focus is the technology itself.", "label": "Sci/Tech"}
+```
+
+Predicted y = **Sci/Tech** (matches expected y)
